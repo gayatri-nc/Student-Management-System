@@ -85,8 +85,6 @@ Student-Management-System/
 
 **Gayatri N C**
 
-B.Tech Computer Science Engineering Student
-
 ## Future Improvements
 
 * Export student records to CSV
